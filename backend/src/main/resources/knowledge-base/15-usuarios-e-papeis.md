@@ -28,7 +28,6 @@ O Argos controla o acesso por papéis (RBAC). Cada usuário pertence a uma únic
 | Gerenciar usuários (tela Usuários) | sim | não | não | não |
 | Criar e revogar chaves de API (tela Chaves de API) | sim | não | não | não |
 | Gerar chave no assistente Conectar App | sim | não | não | não |
-| Reindexar a base de conhecimento da Lia | sim | não | não | não |
 
 Quando alguém tenta uma ação sem permissão, o console mostra "Você não tem permissão para esta ação."
 

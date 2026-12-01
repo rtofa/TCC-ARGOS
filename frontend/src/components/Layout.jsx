@@ -135,7 +135,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <OnboardingTour open={tourOpen} onClose={() => setTourOpen(false)} />
-      <HelpAssistant isAdmin={session.role === 'ADMIN'} />
+      <HelpAssistant />
     </div>
   )
 }

@@ -50,10 +50,6 @@ Se os modelos de linguagem estiverem indisponíveis, a Lia mostra os trechos da 
 - Faça uma pergunta por vez.
 - Se a resposta não ajudou, reformule com mais detalhes ou pergunte de outro jeito.
 
-## Base de conhecimento (Administradores)
-
-Administradores veem, no botão de informações do chat, a base de conhecimento usada pela Lia: quantidade de documentos e trechos, se a busca é híbrida ou somente textual, se o reranking está ligado e quais modelos de linguagem estão configurados. O botão **Reindexar documentos** processa novamente a documentação (só os documentos novos ou alterados são reprocessados).
-
 ## Privacidade
 
 As perguntas passam por mascaramento de dados pessoais antes de chegar a qualquer serviço externo. Mesmo assim, não informe senhas, chaves de API ou dados pessoais nas perguntas.

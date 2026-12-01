@@ -824,16 +824,6 @@ code.mono { padding: 1px 5px; background: var(--surface-2); border-radius: 4px; 
 .lia-stop-square { width: 11px; height: 11px; border-radius: 3px; background: #fff; }
 .lia-footnote { margin: 6px 0 10px; text-align: center; font-size: 11px; color: var(--muted); }
 
-.lia-knowledge { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 16px; }
-.lia-facts { display: grid; gap: 8px; margin: 0; padding: 12px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
-.lia-facts div { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; }
-.lia-facts dt { color: var(--muted); }
-.lia-facts dd { margin: 0; font-weight: 600; text-align: right; }
-.lia-label { margin: 4px 0 0; font-size: 12px; font-weight: 600; color: var(--muted); }
-.lia-list { margin: 0; padding-left: 18px; font-size: 12.5px; overflow-wrap: anywhere; }
-.lia-warning { margin: 0; padding: 8px 10px; font-size: 12.5px; color: var(--warning-text); background: var(--warning-soft); border-radius: 8px; }
-.lia-reindex { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; border-top: 1px solid var(--border); }
-.lia-reindex p { margin: 0; }
 
 @media (max-width: 600px) {
   .lia-launcher { right: 16px; bottom: 16px; }

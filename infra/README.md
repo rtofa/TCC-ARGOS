@@ -165,7 +165,7 @@ Edite `terraform.tfvars` e rode `terraform apply`. Mudanças nas variáveis do b
 - [ ] Criar organização, entrar e criar um usuário Editor.
 - [ ] Gerar uma chave de API e enviar o sinal de teste pelo **Conectar App** (o serviço aparece na Telemetria).
 - [ ] Abrir um incidente manual e mudar o status.
-- [ ] Conversar com a Lia: o botão de informações (Administrador) mostra 22 documentos e busca "Híbrida (textual + vetorial)" se a chave da OpenAI foi informada.
+- [ ] Conversar com a Lia: ela responde com base na documentação. Para conferir a base (22 documentos e busca "Híbrida" com a chave da OpenAI), um Administrador consulta `GET <app_url>/api/support/knowledge`.
 - [ ] Fazer um segundo deploy com `deploy.ps1` e conferir que você **continua logado**: a chave do JWT é compartilhada.
 - [ ] Conferir o alerta de orçamento no e-mail (a AWS pede confirmação na primeira vez).
 
