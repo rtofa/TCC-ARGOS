@@ -113,3 +113,7 @@ cd backend && ./mvnw verify
 # Frontend (lint e build de produção)
 cd frontend && npm ci && npm run lint && npm run build
 ```
+
+## Licença
+
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
